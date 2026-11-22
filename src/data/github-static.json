@@ -2,15 +2,15 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/216241748?v=4",
   "name": "Sami",
   "login": "Sami001-OG",
-  "bio": "In the depth of codes,a little brain working harder than before.",
+  "bio": "In the depth of codes,a little brain working harder than before.\r\n\"CSE Engineer & AI Web Developer in Dhaka, Bangladesh\"\r\n",
   "location": "",
   "twitter": "Sami38174202",
-  "blog": "",
+  "blog": "https://www.samish.me/",
   "email": "",
-  "followers": 37,
+  "followers": 38,
   "following": 12,
-  "publicRepos": 34,
-  "totalStars": 28,
+  "publicRepos": 36,
+  "totalStars": 29,
   "pinnedRepos": [],
   "repos": [
     {
@@ -82,6 +82,22 @@
       "homepage": "",
       "createdAt": "2026-03-24T15:25:32Z",
       "updatedAt": "2026-03-24T15:26:11Z"
+    },
+    {
+      "id": 1360583786,
+      "title": "OpenCode-Gateway",
+      "description": "No description provided.",
+      "tags": [
+        "JavaScript"
+      ],
+      "status": "Live",
+      "statusColor": "emerald",
+      "stars": 1,
+      "forks": 0,
+      "href": "https://github.com/Sami001-OG/OpenCode-Gateway",
+      "homepage": "",
+      "createdAt": "2026-09-07T19:12:08Z",
+      "updatedAt": "2026-11-21T23:11:03Z"
     },
     {
       "id": 1374865761,
@@ -164,56 +180,48 @@
       "updatedAt": "2026-07-07T20:39:03Z"
     },
     {
-      "id": 1223246699,
-      "title": "mmmm",
-      "description": "asasasdsdsds",
-      "tags": [
-        "JavaScript"
-      ],
-      "status": "Live",
-      "statusColor": "emerald",
-      "stars": 0,
-      "forks": 0,
-      "href": "https://github.com/Sami001-OG/mmmm",
-      "homepage": "https://porfoliofsami.vercel.app",
-      "createdAt": "2026-04-28T06:26:28Z",
-      "updatedAt": "2026-11-19T10:15:25Z"
-    },
-    {
-      "id": 1462631712,
-      "title": "Ricks-clips-reverse-engineered",
+      "id": 1467127364,
+      "title": "batfolio",
       "description": "No description provided.",
-      "tags": [],
-      "status": "Live",
-      "statusColor": "emerald",
-      "stars": 0,
-      "forks": 0,
-      "href": "https://github.com/Sami001-OG/Ricks-clips-reverse-engineered",
-      "homepage": "",
-      "createdAt": "2026-11-18T10:15:13Z",
-      "updatedAt": "2026-11-19T09:32:25Z"
-    },
-    {
-      "id": 1432332002,
-      "title": "dhamti-jonoseba",
-      "description": "dhamti-jonoseba",
       "tags": [
-        "TypeScript"
+        "HTML"
       ],
       "status": "Live",
       "statusColor": "emerald",
       "stars": 0,
-      "forks": 1,
-      "href": "https://github.com/Sami001-OG/dhamti-jonoseba",
-      "homepage": "https://dhamti-jonoseba.vercel.app",
-      "createdAt": "2026-10-24T15:41:39Z",
-      "updatedAt": "2026-11-17T08:30:04Z"
+      "forks": 0,
+      "href": "https://github.com/Sami001-OG/batfolio",
+      "homepage": "https://sami001-og.github.io/batfolio/",
+      "createdAt": "2026-11-22T01:53:36Z",
+      "updatedAt": "2026-11-22T01:55:26Z"
+    },
+    {
+      "id": 1466182661,
+      "title": "llm-gateway",
+      "description": "Multi-account OpenAI/Anthropic API gateway with key rotation, cooldowns and a web dashboard",
+      "tags": [
+        "Python",
+        "anthropic",
+        "api-gateway",
+        "claude-code",
+        "llm-gateway",
+        "openai",
+        "python"
+      ],
+      "status": "Live",
+      "statusColor": "emerald",
+      "stars": 0,
+      "forks": 0,
+      "href": "https://github.com/Sami001-OG/llm-gateway",
+      "homepage": "",
+      "createdAt": "2026-11-21T04:39:58Z",
+      "updatedAt": "2026-11-21T05:10:38Z"
     }
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "percentage": 55
+      "percentage": 53
     },
     {
       "name": "JavaScript",
@@ -225,7 +233,7 @@
     },
     {
       "name": "Python",
-      "percentage": 11
+      "percentage": 12
     },
     {
       "name": "CSS",
@@ -2190,8 +2198,8 @@
       ]
     ]
   },
-  "fetchedAt": "2026-11-20T09:58:11.595Z",
-  "githubFetchedAt": "2026-11-20T09:58:11.595Z",
+  "fetchedAt": "2026-11-22T09:42:45.687Z",
+  "githubFetchedAt": "2026-11-22T09:42:45.687Z",
   "contributionsFetchedAt": "2026-10-28T19:36:40.127Z",
   "systems": [
     {
@@ -2199,59 +2207,52 @@
       "url": "https://endellion-trade.onrender.com/",
       "ok": false,
       "status": 503,
-      "ms": 311
+      "ms": 775
     },
     {
       "name": "myReactApp",
       "url": "https://myreactapp-alpha-nine.vercel.app/",
       "ok": false,
       "status": 404,
-      "ms": 288
+      "ms": 116
     },
     {
       "name": "Flow",
       "url": "https://flow-7qiy.onrender.com/",
       "ok": false,
       "status": 503,
-      "ms": 363
+      "ms": 793
     },
     {
       "name": "GGShot",
       "url": "https://gg-shot.vercel.app",
       "ok": false,
       "status": 404,
-      "ms": 215
+      "ms": 145
     },
     {
-      "name": "mmmm",
-      "url": "https://porfoliofsami.vercel.app",
-      "ok": false,
-      "status": 404,
-      "ms": 260
-    },
-    {
-      "name": "dhamti-jonoseba",
-      "url": "https://dhamti-jonoseba.vercel.app",
+      "name": "batfolio",
+      "url": "https://sami001-og.github.io/batfolio/",
       "ok": true,
       "status": 200,
-      "ms": 410
+      "ms": 216
     }
   ],
-  "systemsCheckedAt": "2026-11-20T09:58:12.012Z",
+  "systemsCheckedAt": "2026-11-22T09:42:46.483Z",
   "projectImages": {
-    "https://dhamti-jonoseba.vercel.app": "https://dhamti-jonoseba.vercel.app/og-image-v3.jpg",
+    "https://sami001-og.github.io/batfolio/": "https://i.ibb.co.com/yBYpGD37/1795311618861.jpg",
     "https://github.com/Sami001-OG/forge": "https://opengraph.githubassets.com/76a7b3663840818926e1329bb7dafd2417ab4a56470e0de85a520ecf4e511d96/Sami001-OG/forge",
     "https://github.com/Sami001-OG/Crypto-Backtester-and-Strategy-Optimizer": "https://opengraph.githubassets.com/3f0b768111627b7133bb0eb9447d2300d8231ea15b07cb33a47d7a2ac9cc8bd0/Sami001-OG/Crypto-Backtester-and-Strategy-Optimizer",
     "https://github.com/Sami001-OG/Winning-AI": "https://opengraph.githubassets.com/c35558631ce7fe946b7ab4e4b08eea085c16403918e0a3a95aa4c07a6d9db3dd/Sami001-OG/Winning-AI",
     "https://github.com/Sami001-OG/Sami001-OG": "https://opengraph.githubassets.com/a18618ff6ad853bc12768b5666049d8a3a0391c2cb522a2471cb38bcffffe085/Sami001-OG/Sami001-OG",
+    "https://github.com/Sami001-OG/OpenCode-Gateway": "https://opengraph.githubassets.com/64db2e97a7a5b8ab7df745d29dc41011d413100b333d14caa0f2b853485daad8/Sami001-OG/OpenCode-Gateway",
     "https://github.com/Sami001-OG/myReactApp": "https://opengraph.githubassets.com/35f5e9b1ba12a7dba8c5a8496643de7dce45713ff9873cedd3814d9da58ae488/Sami001-OG/myReactApp",
     "https://github.com/Sami001-OG/Flow": "https://opengraph.githubassets.com/d30e447cb39e63e78c64b7357d5cb34962b77332f2decf4dec7adb5bb2250b96/Sami001-OG/Flow",
     "https://github.com/Sami001-OG/scrybe": "https://opengraph.githubassets.com/6bfe7bed359f3439f3aee3cb9d5f7011b3c60c612f28ddd772f0896d4c8c462a/Sami001-OG/scrybe",
     "https://github.com/Sami001-OG/GGShot": "https://opengraph.githubassets.com/4db351772308e83c82a89311ed086c91033c31e9186ec661ff795bcdb359c273/Sami001-OG/GGShot",
     "https://github.com/Sami001-OG/VDOC": "https://opengraph.githubassets.com/75382613abd167a525fd8d5c83642b179d63e8d5ba482557ac8bbd44ab2079f7/Sami001-OG/VDOC",
-    "https://github.com/Sami001-OG/mmmm": "https://opengraph.githubassets.com/5e940a5ac100488f798938c36d7f3c63ab49870ae331d7b861ac7de70c544078/Sami001-OG/mmmm",
-    "https://github.com/Sami001-OG/Ricks-clips-reverse-engineered": "https://opengraph.githubassets.com/687ed85056e395eb58e3bc410a56365392afca4defcb4dd17209e3360c00ecbf/Sami001-OG/Ricks-clips-reverse-engineered",
-    "https://github.com/Sami001-OG/dhamti-jonoseba": "https://opengraph.githubassets.com/a8a5e3008baedc65831a8cb21bb72fa5e717a180c5e1450670b3dd14ec1ab921/Sami001-OG/dhamti-jonoseba"
+    "https://github.com/Sami001-OG/batfolio": "https://opengraph.githubassets.com/db0479b4b65516e30d373debc22306a7a9c9aa1a9860a403ed49ec3c358223c3/Sami001-OG/batfolio",
+    "https://github.com/Sami001-OG/llm-gateway": "https://opengraph.githubassets.com/7ca4d4b80930cddbdd0ce68237ffc0dff3b6b959f29b765a846cec2c98e0fc5d/Sami001-OG/llm-gateway"
   },
-  "projectImagesCheckedAt": "2026-11-20T09:58:12.788Z"
+  "projectImagesCheckedAt": "2026-11-22T09:42:46.567Z"
 }
