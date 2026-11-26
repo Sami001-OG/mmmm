@@ -193,7 +193,7 @@
       "href": "https://github.com/Sami001-OG/mmmm",
       "homepage": "https://porfoliofsami.vercel.app",
       "createdAt": "2026-04-28T06:26:28Z",
-      "updatedAt": "2026-11-24T12:24:55Z"
+      "updatedAt": "2026-11-25T11:13:10Z"
     },
     {
       "id": 1467127364,
@@ -215,19 +215,19 @@
   "languages": [
     {
       "name": "TypeScript",
-      "percentage": 53
-    },
-    {
-      "name": "HTML",
-      "percentage": 14
+      "percentage": 51
     },
     {
       "name": "JavaScript",
-      "percentage": 14
+      "percentage": 16
+    },
+    {
+      "name": "HTML",
+      "percentage": 13
     },
     {
       "name": "Python",
-      "percentage": 12
+      "percentage": 13
     },
     {
       "name": "CSS",
@@ -2192,8 +2192,8 @@
       ]
     ]
   },
-  "fetchedAt": "2026-11-25T11:13:08.036Z",
-  "githubFetchedAt": "2026-11-25T11:13:08.036Z",
+  "fetchedAt": "2026-11-26T10:49:21.409Z",
+  "githubFetchedAt": "2026-11-26T10:49:21.409Z",
   "contributionsFetchedAt": "2026-10-28T19:36:40.127Z",
   "systems": [
     {
@@ -2201,45 +2201,45 @@
       "url": "https://endellion-trade.onrender.com/",
       "ok": false,
       "status": 503,
-      "ms": 329
+      "ms": 254
     },
     {
       "name": "myReactApp",
       "url": "https://myreactapp-alpha-nine.vercel.app/",
       "ok": false,
       "status": 404,
-      "ms": 153
+      "ms": 37
     },
     {
       "name": "Flow",
       "url": "https://flow-7qiy.onrender.com/",
       "ok": false,
       "status": 503,
-      "ms": 375
+      "ms": 239
     },
     {
       "name": "GGShot",
       "url": "https://gg-shot.vercel.app",
       "ok": false,
       "status": 404,
-      "ms": 220
+      "ms": 56
     },
     {
       "name": "mmmm",
       "url": "https://porfoliofsami.vercel.app",
       "ok": false,
       "status": 404,
-      "ms": 224
+      "ms": 62
     },
     {
       "name": "batfolio",
       "url": "https://sami001-og.github.io/batfolio/",
       "ok": true,
       "status": 200,
-      "ms": 266
+      "ms": 165
     }
   ],
-  "systemsCheckedAt": "2026-11-25T11:13:08.414Z",
+  "systemsCheckedAt": "2026-11-26T10:49:21.663Z",
   "projectImages": {
     "https://sami001-og.github.io/batfolio/": "https://i.ibb.co.com/yBYpGD37/1795311618861.jpg",
     "https://github.com/Sami001-OG/forge": "https://opengraph.githubassets.com/76a7b3663840818926e1329bb7dafd2417ab4a56470e0de85a520ecf4e511d96/Sami001-OG/forge",
@@ -2255,5 +2255,5 @@
     "https://github.com/Sami001-OG/mmmm": "https://opengraph.githubassets.com/5e940a5ac100488f798938c36d7f3c63ab49870ae331d7b861ac7de70c544078/Sami001-OG/mmmm",
     "https://github.com/Sami001-OG/batfolio": "https://opengraph.githubassets.com/db0479b4b65516e30d373debc22306a7a9c9aa1a9860a403ed49ec3c358223c3/Sami001-OG/batfolio"
   },
-  "projectImagesCheckedAt": "2026-11-25T11:13:09.127Z"
+  "projectImagesCheckedAt": "2026-11-26T10:49:22.538Z"
 }
