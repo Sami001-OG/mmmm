@@ -7,9 +7,9 @@
   "twitter": "Sami38174202",
   "blog": "https://www.samish.me/",
   "email": "",
-  "followers": 38,
+  "followers": 39,
   "following": 12,
-  "publicRepos": 37,
+  "publicRepos": 38,
   "totalStars": 29,
   "pinnedRepos": [],
   "repos": [
@@ -180,20 +180,20 @@
       "updatedAt": "2026-07-07T20:39:03Z"
     },
     {
-      "id": 1473829544,
-      "title": "OSQuest",
+      "id": 1476354793,
+      "title": "TV-Backtester",
       "description": "No description provided.",
       "tags": [
-        "JavaScript"
+        "Python"
       ],
       "status": "Live",
       "statusColor": "emerald",
       "stars": 0,
       "forks": 0,
-      "href": "https://github.com/Sami001-OG/OSQuest",
+      "href": "https://github.com/Sami001-OG/TV-Backtester",
       "homepage": "",
-      "createdAt": "2026-11-27T01:02:15Z",
-      "updatedAt": "2026-11-27T12:44:19Z"
+      "createdAt": "2026-11-29T07:09:04Z",
+      "updatedAt": "2026-11-29T07:09:15Z"
     },
     {
       "id": 1223246699,
@@ -209,7 +209,7 @@
       "href": "https://github.com/Sami001-OG/mmmm",
       "homepage": "https://porfoliofsami.vercel.app",
       "createdAt": "2026-04-28T06:26:28Z",
-      "updatedAt": "2026-11-26T10:49:23Z"
+      "updatedAt": "2026-11-28T10:19:00Z"
     }
   ],
   "languages": [
@@ -227,7 +227,7 @@
     },
     {
       "name": "Python",
-      "percentage": 11
+      "percentage": 12
     },
     {
       "name": "CSS",
@@ -2192,8 +2192,8 @@
       ]
     ]
   },
-  "fetchedAt": "2026-11-28T10:18:58.274Z",
-  "githubFetchedAt": "2026-11-28T10:18:58.274Z",
+  "fetchedAt": "2026-11-29T10:17:54.833Z",
+  "githubFetchedAt": "2026-11-29T10:17:54.833Z",
   "contributionsFetchedAt": "2026-10-28T19:36:40.127Z",
   "systems": [
     {
@@ -2201,38 +2201,38 @@
       "url": "https://endellion-trade.onrender.com/",
       "ok": false,
       "status": 503,
-      "ms": 253
+      "ms": 251
     },
     {
       "name": "myReactApp",
       "url": "https://myreactapp-alpha-nine.vercel.app/",
       "ok": false,
       "status": 404,
-      "ms": 136
+      "ms": 96
     },
     {
       "name": "Flow",
       "url": "https://flow-7qiy.onrender.com/",
       "ok": false,
       "status": 503,
-      "ms": 275
+      "ms": 245
     },
     {
       "name": "GGShot",
       "url": "https://gg-shot.vercel.app",
       "ok": false,
       "status": 404,
-      "ms": 134
+      "ms": 113
     },
     {
       "name": "mmmm",
       "url": "https://porfoliofsami.vercel.app",
       "ok": false,
       "status": 404,
-      "ms": 133
+      "ms": 120
     }
   ],
-  "systemsCheckedAt": "2026-11-28T10:18:58.552Z",
+  "systemsCheckedAt": "2026-11-29T10:17:55.085Z",
   "projectImages": {
     "https://github.com/Sami001-OG/forge": "https://opengraph.githubassets.com/76a7b3663840818926e1329bb7dafd2417ab4a56470e0de85a520ecf4e511d96/Sami001-OG/forge",
     "https://github.com/Sami001-OG/Crypto-Backtester-and-Strategy-Optimizer": "https://opengraph.githubassets.com/3f0b768111627b7133bb0eb9447d2300d8231ea15b07cb33a47d7a2ac9cc8bd0/Sami001-OG/Crypto-Backtester-and-Strategy-Optimizer",
@@ -2244,8 +2244,8 @@
     "https://github.com/Sami001-OG/scrybe": "https://opengraph.githubassets.com/6bfe7bed359f3439f3aee3cb9d5f7011b3c60c612f28ddd772f0896d4c8c462a/Sami001-OG/scrybe",
     "https://github.com/Sami001-OG/GGShot": "https://opengraph.githubassets.com/4db351772308e83c82a89311ed086c91033c31e9186ec661ff795bcdb359c273/Sami001-OG/GGShot",
     "https://github.com/Sami001-OG/VDOC": "https://opengraph.githubassets.com/75382613abd167a525fd8d5c83642b179d63e8d5ba482557ac8bbd44ab2079f7/Sami001-OG/VDOC",
-    "https://github.com/Sami001-OG/OSQuest": "https://opengraph.githubassets.com/d40ea2bd0e6f6e20df4cf2081a1eca3ed4acf9fdfada1ce8fe95e3ef9252385f/Sami001-OG/OSQuest",
+    "https://github.com/Sami001-OG/TV-Backtester": "https://opengraph.githubassets.com/8044b86d40a7af76010bb04b8304c184b095ad98ae2287bf6664072c163908a1/Sami001-OG/TV-Backtester",
     "https://github.com/Sami001-OG/mmmm": "https://opengraph.githubassets.com/5e940a5ac100488f798938c36d7f3c63ab49870ae331d7b861ac7de70c544078/Sami001-OG/mmmm"
   },
-  "projectImagesCheckedAt": "2026-11-28T10:18:59.275Z"
+  "projectImagesCheckedAt": "2026-11-29T10:17:55.724Z"
 }
