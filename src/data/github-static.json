@@ -97,7 +97,7 @@
       "href": "https://github.com/Sami001-OG/ember-agent",
       "homepage": "",
       "createdAt": "2026-12-12T04:50:58Z",
-      "updatedAt": "2026-12-19T06:12:25Z"
+      "updatedAt": "2026-12-20T05:56:16Z"
     },
     {
       "id": 1360583786,
@@ -209,25 +209,25 @@
       "href": "https://github.com/Sami001-OG/mmmm",
       "homepage": "https://porfoliofsami.vercel.app",
       "createdAt": "2026-04-28T06:26:28Z",
-      "updatedAt": "2026-12-18T08:08:51Z"
+      "updatedAt": "2026-12-19T07:50:20Z"
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "percentage": 34
+      "percentage": 38
     },
     {
       "name": "TypeScript",
-      "percentage": 32
+      "percentage": 30
     },
     {
       "name": "HTML",
-      "percentage": 19
+      "percentage": 18
     },
     {
       "name": "JavaScript",
-      "percentage": 11
+      "percentage": 10
     },
     {
       "name": "CSS",
@@ -2196,8 +2196,8 @@
       ]
     ]
   },
-  "fetchedAt": "2026-12-19T07:50:18.640Z",
-  "githubFetchedAt": "2026-12-19T07:50:18.640Z",
+  "fetchedAt": "2026-12-20T08:01:17.310Z",
+  "githubFetchedAt": "2026-12-20T08:01:17.310Z",
   "contributionsFetchedAt": "2026-10-28T19:36:40.127Z",
   "systems": [
     {
@@ -2205,38 +2205,38 @@
       "url": "https://endellion-trade.onrender.com/",
       "ok": false,
       "status": 503,
-      "ms": 272
+      "ms": 282
     },
     {
       "name": "myReactApp",
       "url": "https://myreactapp-alpha-nine.vercel.app/",
       "ok": false,
       "status": 404,
-      "ms": 76
+      "ms": 36
     },
     {
       "name": "Flow",
       "url": "https://flow-7qiy.onrender.com/",
       "ok": false,
       "status": 503,
-      "ms": 291
+      "ms": 237
     },
     {
       "name": "GGShot",
       "url": "https://gg-shot.vercel.app",
       "ok": false,
       "status": 404,
-      "ms": 126
+      "ms": 42
     },
     {
       "name": "mmmm",
       "url": "https://porfoliofsami.vercel.app",
       "ok": false,
       "status": 404,
-      "ms": 123
+      "ms": 50
     }
   ],
-  "systemsCheckedAt": "2026-12-19T07:50:18.934Z",
+  "systemsCheckedAt": "2026-12-20T08:01:17.592Z",
   "projectImages": {
     "https://github.com/Sami001-OG/forge": "https://opengraph.githubassets.com/76a7b3663840818926e1329bb7dafd2417ab4a56470e0de85a520ecf4e511d96/Sami001-OG/forge",
     "https://github.com/Sami001-OG/Crypto-Backtester-and-Strategy-Optimizer": "https://opengraph.githubassets.com/3f0b768111627b7133bb0eb9447d2300d8231ea15b07cb33a47d7a2ac9cc8bd0/Sami001-OG/Crypto-Backtester-and-Strategy-Optimizer",
@@ -2251,5 +2251,5 @@
     "https://github.com/Sami001-OG/VDOC": "https://opengraph.githubassets.com/75382613abd167a525fd8d5c83642b179d63e8d5ba482557ac8bbd44ab2079f7/Sami001-OG/VDOC",
     "https://github.com/Sami001-OG/mmmm": "https://opengraph.githubassets.com/5e940a5ac100488f798938c36d7f3c63ab49870ae331d7b861ac7de70c544078/Sami001-OG/mmmm"
   },
-  "projectImagesCheckedAt": "2026-12-19T07:50:19.555Z"
+  "projectImagesCheckedAt": "2026-12-20T08:01:18.187Z"
 }
