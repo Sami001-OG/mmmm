@@ -1,6 +1,6 @@
 {
   "avatarUrl": "https://avatars.githubusercontent.com/u/216241748?v=4",
-  "name": "Sami",
+  "name": "Mohammad Sami",
   "login": "Sami001-OG",
   "bio": "In the depth of codes,a little brain working harder than before.\r\n\"CSE Engineer & AI Web Developer in Dhaka, Bangladesh\"\r\n",
   "location": "",
@@ -10,7 +10,7 @@
   "followers": 38,
   "following": 11,
   "publicRepos": 41,
-  "totalStars": 30,
+  "totalStars": 31,
   "pinnedRepos": [],
   "repos": [
     {
@@ -70,6 +70,22 @@
       "updatedAt": "2026-06-19T04:52:40Z"
     },
     {
+      "id": 1493510861,
+      "title": "ember-agent",
+      "description": "A terminal coding agent with interactive approvals, resumable sessions and verification evidence.",
+      "tags": [
+        "Python"
+      ],
+      "status": "Live",
+      "statusColor": "emerald",
+      "stars": 2,
+      "forks": 0,
+      "href": "https://github.com/Sami001-OG/ember-agent",
+      "homepage": "",
+      "createdAt": "2026-12-12T04:50:58Z",
+      "updatedAt": "2026-12-26T06:29:45Z"
+    },
+    {
       "id": 1190748151,
       "title": "Sami001-OG",
       "description": "No description provided.",
@@ -82,22 +98,6 @@
       "homepage": "",
       "createdAt": "2026-03-24T15:25:32Z",
       "updatedAt": "2026-03-24T15:26:11Z"
-    },
-    {
-      "id": 1493510861,
-      "title": "ember-agent",
-      "description": "A terminal coding agent with interactive approvals, resumable sessions and verification evidence.",
-      "tags": [
-        "Python"
-      ],
-      "status": "Live",
-      "statusColor": "emerald",
-      "stars": 1,
-      "forks": 0,
-      "href": "https://github.com/Sami001-OG/ember-agent",
-      "homepage": "",
-      "createdAt": "2026-12-12T04:50:58Z",
-      "updatedAt": "2026-12-23T06:55:25Z"
     },
     {
       "id": 1360583786,
@@ -209,17 +209,17 @@
       "href": "https://github.com/Sami001-OG/mmmm",
       "homepage": "https://porfoliofsami.vercel.app",
       "createdAt": "2026-04-28T06:26:28Z",
-      "updatedAt": "2026-12-24T08:46:36Z"
+      "updatedAt": "2026-12-25T08:57:03Z"
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "percentage": 38
+      "percentage": 39
     },
     {
       "name": "TypeScript",
-      "percentage": 30
+      "percentage": 29
     },
     {
       "name": "HTML",
@@ -2196,8 +2196,8 @@
       ]
     ]
   },
-  "fetchedAt": "2026-12-25T08:57:01.070Z",
-  "githubFetchedAt": "2026-12-25T08:57:01.070Z",
+  "fetchedAt": "2026-12-26T08:36:10.799Z",
+  "githubFetchedAt": "2026-12-26T08:36:10.799Z",
   "contributionsFetchedAt": "2026-10-28T19:36:40.127Z",
   "systems": [
     {
@@ -2205,44 +2205,44 @@
       "url": "https://endellion-trade.onrender.com/",
       "ok": false,
       "status": 503,
-      "ms": 245
+      "ms": 359
     },
     {
       "name": "myReactApp",
       "url": "https://myreactapp-alpha-nine.vercel.app/",
       "ok": false,
       "status": 404,
-      "ms": 105
+      "ms": 120
     },
     {
       "name": "Flow",
       "url": "https://flow-7qiy.onrender.com/",
       "ok": false,
       "status": 503,
-      "ms": 281
+      "ms": 306
     },
     {
       "name": "GGShot",
       "url": "https://gg-shot.vercel.app",
       "ok": false,
       "status": 404,
-      "ms": 129
+      "ms": 181
     },
     {
       "name": "mmmm",
       "url": "https://porfoliofsami.vercel.app",
       "ok": false,
       "status": 404,
-      "ms": 132
+      "ms": 225
     }
   ],
-  "systemsCheckedAt": "2026-12-25T08:57:01.353Z",
+  "systemsCheckedAt": "2026-12-26T08:36:11.159Z",
   "projectImages": {
     "https://github.com/Sami001-OG/forge": "https://opengraph.githubassets.com/76a7b3663840818926e1329bb7dafd2417ab4a56470e0de85a520ecf4e511d96/Sami001-OG/forge",
     "https://github.com/Sami001-OG/Crypto-Backtester-and-Strategy-Optimizer": "https://opengraph.githubassets.com/3f0b768111627b7133bb0eb9447d2300d8231ea15b07cb33a47d7a2ac9cc8bd0/Sami001-OG/Crypto-Backtester-and-Strategy-Optimizer",
     "https://github.com/Sami001-OG/Winning-AI": "https://opengraph.githubassets.com/c35558631ce7fe946b7ab4e4b08eea085c16403918e0a3a95aa4c07a6d9db3dd/Sami001-OG/Winning-AI",
+    "https://github.com/Sami001-OG/ember-agent": "https://opengraph.githubassets.com/0853d88f8c20ba0693263cfa4b9a0e01383952f6115da3be70e25f2b5578311c/Sami001-OG/ember-agent",
     "https://github.com/Sami001-OG/Sami001-OG": "https://opengraph.githubassets.com/a18618ff6ad853bc12768b5666049d8a3a0391c2cb522a2471cb38bcffffe085/Sami001-OG/Sami001-OG",
-    "https://github.com/Sami001-OG/ember-agent": "https://opengraph.githubassets.com/4bd5358f6652e32006e74e290f2adfa40734e1202b83b69a0962508792649909/Sami001-OG/ember-agent",
     "https://github.com/Sami001-OG/OpenCode-Gateway": "https://opengraph.githubassets.com/64db2e97a7a5b8ab7df745d29dc41011d413100b333d14caa0f2b853485daad8/Sami001-OG/OpenCode-Gateway",
     "https://github.com/Sami001-OG/myReactApp": "https://opengraph.githubassets.com/35f5e9b1ba12a7dba8c5a8496643de7dce45713ff9873cedd3814d9da58ae488/Sami001-OG/myReactApp",
     "https://github.com/Sami001-OG/Flow": "https://opengraph.githubassets.com/d30e447cb39e63e78c64b7357d5cb34962b77332f2decf4dec7adb5bb2250b96/Sami001-OG/Flow",
@@ -2251,5 +2251,5 @@
     "https://github.com/Sami001-OG/VDOC": "https://opengraph.githubassets.com/75382613abd167a525fd8d5c83642b179d63e8d5ba482557ac8bbd44ab2079f7/Sami001-OG/VDOC",
     "https://github.com/Sami001-OG/mmmm": "https://opengraph.githubassets.com/5e940a5ac100488f798938c36d7f3c63ab49870ae331d7b861ac7de70c544078/Sami001-OG/mmmm"
   },
-  "projectImagesCheckedAt": "2026-12-25T08:57:02.062Z"
+  "projectImagesCheckedAt": "2026-12-26T08:36:11.772Z"
 }
