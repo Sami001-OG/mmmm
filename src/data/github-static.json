@@ -9,7 +9,7 @@
   "email": "",
   "followers": 38,
   "following": 11,
-  "publicRepos": 41,
+  "publicRepos": 42,
   "totalStars": 31,
   "pinnedRepos": [],
   "repos": [
@@ -196,42 +196,58 @@
       "updatedAt": "2026-07-07T20:39:03Z"
     },
     {
-      "id": 1223246699,
-      "title": "mmmm",
-      "description": "asasasdsdsds",
+      "id": 1512345319,
+      "title": "rustllm",
+      "description": "Pure-Rust ARM64 mobile LLM inference engine with zero-copy GGUF, NEON/AVX2/AVX-512 quantized kernels, cache-optimal weight repacking, outlier-robust Q8_0 KV cache, streaming CLI, and UniFFI mobile bindings",
       "tags": [
-        "JavaScript"
+        "Rust",
+        "arm64",
+        "gguf",
+        "inference",
+        "llm",
+        "neon",
+        "quantization",
+        "rust",
+        "uniffi"
       ],
       "status": "Live",
       "statusColor": "emerald",
       "stars": 0,
       "forks": 0,
-      "href": "https://github.com/Sami001-OG/mmmm",
-      "homepage": "https://porfoliofsami.vercel.app",
-      "createdAt": "2026-04-28T06:26:28Z",
-      "updatedAt": "2026-12-25T08:57:03Z"
+      "href": "https://github.com/Sami001-OG/rustllm",
+      "homepage": "",
+      "createdAt": "2026-12-26T09:27:29Z",
+      "updatedAt": "2026-12-27T07:45:49Z"
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "percentage": 39
+      "percentage": 36
     },
     {
       "name": "TypeScript",
-      "percentage": 29
+      "percentage": 27
     },
     {
       "name": "HTML",
-      "percentage": 17
+      "percentage": 16
     },
     {
       "name": "JavaScript",
-      "percentage": 10
+      "percentage": 9
+    },
+    {
+      "name": "Rust",
+      "percentage": 7
     },
     {
       "name": "CSS",
       "percentage": 4
+    },
+    {
+      "name": "Kotlin",
+      "percentage": 1
     },
     {
       "name": "C++",
@@ -2196,8 +2212,8 @@
       ]
     ]
   },
-  "fetchedAt": "2026-12-26T08:36:10.799Z",
-  "githubFetchedAt": "2026-12-26T08:36:10.799Z",
+  "fetchedAt": "2026-12-27T08:45:24.028Z",
+  "githubFetchedAt": "2026-12-27T08:45:24.028Z",
   "contributionsFetchedAt": "2026-10-28T19:36:40.127Z",
   "systems": [
     {
@@ -2205,38 +2221,31 @@
       "url": "https://endellion-trade.onrender.com/",
       "ok": false,
       "status": 503,
-      "ms": 359
+      "ms": 766
     },
     {
       "name": "myReactApp",
       "url": "https://myreactapp-alpha-nine.vercel.app/",
       "ok": false,
       "status": 404,
-      "ms": 120
+      "ms": 91
     },
     {
       "name": "Flow",
       "url": "https://flow-7qiy.onrender.com/",
       "ok": false,
       "status": 503,
-      "ms": 306
+      "ms": 276
     },
     {
       "name": "GGShot",
       "url": "https://gg-shot.vercel.app",
       "ok": false,
       "status": 404,
-      "ms": 181
-    },
-    {
-      "name": "mmmm",
-      "url": "https://porfoliofsami.vercel.app",
-      "ok": false,
-      "status": 404,
-      "ms": 225
+      "ms": 107
     }
   ],
-  "systemsCheckedAt": "2026-12-26T08:36:11.159Z",
+  "systemsCheckedAt": "2026-12-27T08:45:24.795Z",
   "projectImages": {
     "https://github.com/Sami001-OG/forge": "https://opengraph.githubassets.com/76a7b3663840818926e1329bb7dafd2417ab4a56470e0de85a520ecf4e511d96/Sami001-OG/forge",
     "https://github.com/Sami001-OG/Crypto-Backtester-and-Strategy-Optimizer": "https://opengraph.githubassets.com/3f0b768111627b7133bb0eb9447d2300d8231ea15b07cb33a47d7a2ac9cc8bd0/Sami001-OG/Crypto-Backtester-and-Strategy-Optimizer",
@@ -2249,7 +2258,7 @@
     "https://github.com/Sami001-OG/scrybe": "https://opengraph.githubassets.com/6bfe7bed359f3439f3aee3cb9d5f7011b3c60c612f28ddd772f0896d4c8c462a/Sami001-OG/scrybe",
     "https://github.com/Sami001-OG/GGShot": "https://opengraph.githubassets.com/4db351772308e83c82a89311ed086c91033c31e9186ec661ff795bcdb359c273/Sami001-OG/GGShot",
     "https://github.com/Sami001-OG/VDOC": "https://opengraph.githubassets.com/75382613abd167a525fd8d5c83642b179d63e8d5ba482557ac8bbd44ab2079f7/Sami001-OG/VDOC",
-    "https://github.com/Sami001-OG/mmmm": "https://opengraph.githubassets.com/5e940a5ac100488f798938c36d7f3c63ab49870ae331d7b861ac7de70c544078/Sami001-OG/mmmm"
+    "https://github.com/Sami001-OG/rustllm": "https://opengraph.githubassets.com/226a121063001f34bb3ba5def41335c1f20070c7977797be089c6c9052890453/Sami001-OG/rustllm"
   },
-  "projectImagesCheckedAt": "2026-12-26T08:36:11.772Z"
+  "projectImagesCheckedAt": "2026-12-27T08:45:24.808Z"
 }
