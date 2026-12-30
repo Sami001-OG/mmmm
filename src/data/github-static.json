@@ -217,7 +217,7 @@
       "href": "https://github.com/Sami001-OG/rustllm",
       "homepage": "",
       "createdAt": "2026-12-26T09:27:29Z",
-      "updatedAt": "2026-12-29T08:42:17Z"
+      "updatedAt": "2026-12-30T09:11:06Z"
     }
   ],
   "languages": [
@@ -227,18 +227,18 @@
     },
     {
       "name": "TypeScript",
-      "percentage": 26
+      "percentage": 25
     },
     {
       "name": "HTML",
       "percentage": 15
     },
     {
-      "name": "JavaScript",
-      "percentage": 9
+      "name": "Rust",
+      "percentage": 10
     },
     {
-      "name": "Rust",
+      "name": "JavaScript",
       "percentage": 9
     },
     {
@@ -2212,8 +2212,8 @@
       ]
     ]
   },
-  "fetchedAt": "2026-12-29T09:27:43.756Z",
-  "githubFetchedAt": "2026-12-29T09:27:43.756Z",
+  "fetchedAt": "2026-12-30T09:16:10.880Z",
+  "githubFetchedAt": "2026-12-30T09:16:10.880Z",
   "contributionsFetchedAt": "2026-10-28T19:36:40.127Z",
   "systems": [
     {
@@ -2221,31 +2221,31 @@
       "url": "https://endellion-trade.onrender.com/",
       "ok": false,
       "status": 503,
-      "ms": 329
+      "ms": 311
     },
     {
       "name": "myReactApp",
       "url": "https://myreactapp-alpha-nine.vercel.app/",
       "ok": false,
       "status": 404,
-      "ms": 112
+      "ms": 85
     },
     {
       "name": "Flow",
       "url": "https://flow-7qiy.onrender.com/",
       "ok": false,
       "status": 503,
-      "ms": 334
+      "ms": 284
     },
     {
       "name": "GGShot",
       "url": "https://gg-shot.vercel.app",
       "ok": false,
       "status": 404,
-      "ms": 183
+      "ms": 71
     }
   ],
-  "systemsCheckedAt": "2026-12-29T09:27:44.092Z",
+  "systemsCheckedAt": "2026-12-30T09:16:11.191Z",
   "projectImages": {
     "https://github.com/Sami001-OG/forge": "https://opengraph.githubassets.com/76a7b3663840818926e1329bb7dafd2417ab4a56470e0de85a520ecf4e511d96/Sami001-OG/forge",
     "https://github.com/Sami001-OG/Crypto-Backtester-and-Strategy-Optimizer": "https://opengraph.githubassets.com/3f0b768111627b7133bb0eb9447d2300d8231ea15b07cb33a47d7a2ac9cc8bd0/Sami001-OG/Crypto-Backtester-and-Strategy-Optimizer",
@@ -2260,5 +2260,5 @@
     "https://github.com/Sami001-OG/VDOC": "https://opengraph.githubassets.com/75382613abd167a525fd8d5c83642b179d63e8d5ba482557ac8bbd44ab2079f7/Sami001-OG/VDOC",
     "https://github.com/Sami001-OG/rustllm": "https://opengraph.githubassets.com/226a121063001f34bb3ba5def41335c1f20070c7977797be089c6c9052890453/Sami001-OG/rustllm"
   },
-  "projectImagesCheckedAt": "2026-12-29T09:27:44.734Z"
+  "projectImagesCheckedAt": "2026-12-30T09:16:11.890Z"
 }
